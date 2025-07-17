@@ -7,6 +7,4 @@ This wiki will be used to explain parts of this codebase.
 ## Loop Documentation
 - [Loop Overview](https://github.com/jacobweiler/GENETIS-python/wiki/Loop-Overview)
 - [GA](https://github.com/jacobweiler/GENETIS-python/wiki/GA)
-- [XFdtd](https://github.com/jacobweiler/GENETIS-python/wiki/XFdtd)
-- [AraSim](https://github.com/jacobweiler/GENETIS-python/wiki/AraSim)
 
